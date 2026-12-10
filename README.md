@@ -66,8 +66,8 @@ Before you begin, make sure you have:
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/codetrack-monorepo.git
-cd codetrack-monorepo
+git clone https://github.com/YOUR_USERNAME/codetrack.git
+cd codetrack
 ```
 
 Replace `YOUR_USERNAME` with the GitHub account or organization that owns the repository.
