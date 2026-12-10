@@ -103,7 +103,7 @@ For Google sign-in to work, MongoDB and the required OAuth settings must be conf
 ## 📁 Project Structure
 
 ```text
-codetrack-monorepo/
+codetrack/
 ├── apps/
 │   ├── web/          # React frontend
 │   └── api/          # Express backend
